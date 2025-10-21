@@ -5,7 +5,7 @@
 *    License     : http://www.gnu.org/licenses/gpl.txt  GNU GPL 3.0
 *    Date        : Mayo 2025
 *    Status      : Prototype
-*    Iteration   : 3.0 ( prototype )
+*    Iteration   : 1.0 ( prototype )
 */
 
 import { createAPI } from './apiFactory.js';
@@ -17,12 +17,12 @@ export const studentsSubjectsAPI = createAPI('studentsSubjects');
 // import { createAPI } from './apiFactory.js';
 // const baseAPI = createAPI('studentsSubjects');
 
-// export const studentsSubjectsAPI = 
+// export const studentsSubjectsAPI =
 // {
 //     ...baseAPI, // hereda fetchAll, create, update, remove
 
 //     // método adicional personalizado
-//     async fetchByStudentId(id) 
+//     async fetchByStudentId(id)
 //     {
 //         const res = await fetch(`../../backend/server.php?module=studentsSubjects&studentId=${id}`);
 //         if (!res.ok) throw new Error("No se pudieron obtener asignaciones del estudiante");
@@ -33,7 +33,7 @@ export const studentsSubjectsAPI = createAPI('studentsSubjects');
 /**
  * También permite url personalizadas ahora:
 */
-// const customAPI = createAPI('custom', 
+// const customAPI = createAPI('custom',
 // {
 //     urlOverride: '../../backend/misRutas/personalizadas.php'
 // });
